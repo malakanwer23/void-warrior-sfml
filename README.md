@@ -1,12 +1,14 @@
 # Void Warrior
 
-Our team placed **fifth** in the [Structured Programming Competition](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/) at Ain Shams University with this three-stage shooter built in **C++ and SFML**.
+[![Survival gameplay. Start with a pistol and defeat vampires to unlock the assault rifle as difficulty increases.](assets/survival-guide.svg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
 
-[![Survival mode in Void Warrior, with the player surrounded by enemies and the XP meter in the upper left](assets/survival.jpg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
+Our team placed **fifth** in the [Structured Programming Competition](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/) at Ain Shams University with this three-stage shooter built in **C++ and SFML**.
 
 **[Watch the gameplay on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)** · [Read the playtest guide](docs/review.md)
 
 ## How the stages work
+
+[![Stage one limits ammunition, stage two removes the limit, and stage three switches to endless survival.](assets/stage-progression.svg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
 
 1. **Manage supplies.** Each shot costs ammo. Fight two enemy types with different damage patterns. Pick up health and ammunition between attacks.
 2. **Find room to move.** Ammo is unlimited. Dodge roaming enemies and opponents at the edges while collecting shields and health.
