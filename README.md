@@ -1,28 +1,19 @@
-![Void Warrior · C++  /  SFML  /  Ain Shams University](assets/overview.svg)
+# Void Warrior
 
-**[▶ Gameplay video](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)**　 · 　[Gameplay review](docs/review.md)　 · 　[Project entry](https://www.linkedin.com/in/malak-anwer/details/projects/)
+Our team placed **fifth** in the [Structured Programming Competition](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/) at Ain Shams University with this three-stage shooter built in **C++ and SFML**.
 
-<p align="center">
-  <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/"><img src="assets/survival.jpg" width="550" alt="Void Warrior survival gameplay showing the player, enemies and XP meter"></a><br>
-  <sub><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/">Watch the team gameplay video on LinkedIn</a></sub>
-</p>
+[![Survival mode in Void Warrior, with the player surrounded by enemies and the XP meter in the upper left](assets/survival.jpg)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)
 
-## Fifth place at Ain Shams University
+**[Watch the gameplay on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/)** · [Read the playtest guide](docs/review.md)
 
-Our team built a three-stage shooter for the Faculty of Computer and Information Science’s [Structured Programming Competition](https://www.linkedin.com/feed/update/urn:li:activity:7369403256864673793/). Each stage changes the decision players face, from conserving ammunition to surviving a steadily harder wave of enemies.
+## How the stages work
 
-| Stage | Threats | Player resources |
-| --- | --- | --- |
-| 01 · Resource management | Two enemy types with different damage mechanics | Health and ammo pickups |
-| 02 · Positioning | Edge campers and roaming enemies attack together | Unlimited ammo, shields and health |
-| 03 · Endless survival | Increasing difficulty as XP rises | Start with a pistol and unlock an assault rifle by defeating vampires |
+1. **Manage supplies.** Each shot costs ammo. Fight two enemy types with different damage patterns. Pick up health and ammunition between attacks.
+2. **Find room to move.** Ammo is unlimited. Dodge roaming enemies and opponents at the edges while collecting shields and health.
+3. **Survive as long as possible.** Start with a pistol. Defeat vampires to unlock an assault rifle as rising XP makes the fight harder.
 
-### Watch for the shift in strategy
-
-In stage two, unlimited ammunition frees players to focus on positioning between campers and roaming enemies. In survival mode, defeating vampires unlocks an assault rifle as the difficulty rises.
-
-> **Available materials** · The [gameplay video](https://www.linkedin.com/feed/update/urn:li:ugcPost:7366846181554933765/) shows the team’s build. The [playtest guide](docs/review.md) outlines expected behavior. This repository includes documentation and a gameplay still. The video is hosted on LinkedIn.
+The screenshot shows the third stage. This [project archive](https://www.linkedin.com/in/malak-anwer/details/projects/) includes the gameplay still and suggested playtests. The source code and playable build aren’t included.
 
 ---
 
-**More from Malak Anwer**　 · 　[Oracle](https://github.com/malakanwer23/oracle-forms-database)　 · 　[Statistics](https://github.com/malakanwer23/us-vaccination-mortality-analysis)　 · 　[Credentials](https://github.com/malakanwer23/learning-and-credentials)
+[Malak Anwer](https://github.com/malakanwer23) · [Selected projects](https://github.com/malakanwer23/learning-and-credentials#selected-projects)
